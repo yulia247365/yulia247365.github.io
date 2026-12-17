@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 225">
+<defs>
+<linearGradient id="blue"><stop stop-color="#1751a9"/><stop offset=".25" stop-color="#4b9df7"/><stop offset=".45" stop-color="#80c7ff"/><stop offset=".74" stop-color="#3385ed"/><stop offset="1" stop-color="#1552b0"/></linearGradient>
+<linearGradient id="silver"><stop stop-color="#8eafd7"/><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#90b4e0"/></linearGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#569ff5" stop-opacity=".5"/><stop offset="1" stop-color="#569ff5" stop-opacity=".03"/></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".85" fill="#aac9ef"/></pattern></defs>
+<rect width="540" height="225" fill="#dfedff"/><rect width="540" height="225" fill="url(#dots)"/><defs>
+<linearGradient id="case" x2=".4" y2="1"><stop stop-color="#78bdff"/><stop offset="1" stop-color="#2267cb"/></linearGradient>
+<radialGradient id="ball" cx=".32" cy=".22" r=".78"><stop stop-color="#b8e5ff"/><stop offset=".55" stop-color="#469afa"/><stop offset="1" stop-color="#1b50ab"/></radialGradient>
+</defs><ellipse cx="270" cy="190" rx="139" ry="11" fill="#b5d4f8"/>
+<rect x="164" y="41" width="230" height="148" rx="28" fill="#2158a5"/>
+<rect x="164" y="34" width="230" height="148" rx="28" fill="url(#case)"/>
+<rect x="176" y="44" width="206" height="107" rx="19" fill="#123563"/>
+<path d="M190 75h178M190 99h178M190 123h178M221 53v89M256 53v89M291 53v89M326 53v89" stroke="#265083"/>
+<path d="M188 127q10 0 14-32t14-3q6 23 13 12t14 5 18 18q9 0 14-32t14-3q6 23 13 12t14 5 18 18q9 0 14-32t14-3l7 17" stroke="#74e1ff" fill="none" stroke-width="4" stroke-linecap="round"/>
+<circle cx="351" cy="166" r="9" fill="#18487c"/><circle cx="351" cy="166" r="5" fill="#a5eaff"/>
+<path d="M195 165h46" stroke="#addefe" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 8"/>
+<circle cx="157" cy="80" r="47" fill="#fff" stroke="#bddfff" stroke-width="3"/>
+<path d="M157 108C148 100 124 84 126 69C128 52 148 50 157 64C167 50 186 52 188 69C191 84 166 101 157 108" fill="url(#case)"/>
+<path d="M111 32l-10-12m-1 30-16-6m46-22-3-12" fill="none" stroke="#4b91ef" stroke-width="4" stroke-linecap="round"/></svg>

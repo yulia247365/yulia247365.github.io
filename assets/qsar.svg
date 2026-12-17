@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 225">
+<defs>
+<linearGradient id="blue"><stop stop-color="#1751a9"/><stop offset=".25" stop-color="#4b9df7"/><stop offset=".45" stop-color="#80c7ff"/><stop offset=".74" stop-color="#3385ed"/><stop offset="1" stop-color="#1552b0"/></linearGradient>
+<linearGradient id="silver"><stop stop-color="#8eafd7"/><stop offset=".4" stop-color="#fff"/><stop offset="1" stop-color="#90b4e0"/></linearGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#569ff5" stop-opacity=".5"/><stop offset="1" stop-color="#569ff5" stop-opacity=".03"/></linearGradient>
+<pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".85" fill="#aac9ef"/></pattern></defs>
+<rect width="540" height="225" fill="#dfedff"/><rect width="540" height="225" fill="url(#dots)"/><defs>
+<linearGradient id="case" x2=".4" y2="1"><stop stop-color="#78bdff"/><stop offset="1" stop-color="#2267cb"/></linearGradient>
+<radialGradient id="ball" cx=".32" cy=".22" r=".78"><stop stop-color="#b8e5ff"/><stop offset=".55" stop-color="#469afa"/><stop offset="1" stop-color="#1b50ab"/></radialGradient>
+</defs><ellipse cx="270" cy="190" rx="139" ry="11" fill="#b5d4f8"/>
+<path d="M178 48v40l-49 78q-11 21 14 21h118q23 0 11-21l-48-78V48" fill="#f7fcff" stroke="#427fd1" stroke-width="5"/>
+<rect x="166" y="35" width="70" height="15" rx="7" fill="#9bd2ff" stroke="#427fd1" stroke-width="4"/>
+<path d="M164 128q17-10 38-3t33-3l29 47q5 10-7 10H145q-13 0-6-11Z" fill="url(#case)"/>
+<path d="M170 135h18m-27 14h16m-25 15h22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+<g fill="#91d7ff"><circle cx="205" cy="150" r="6"/><circle cx="229" cy="160" r="9"/><circle cx="211" cy="104" r="7"/><circle cx="194" cy="87" r="4"/></g>
+<path d="M286 83l54-31 54 31v61l-54 31-54-31zM394 83l42-27m-42 88 39 20M286 83l-32-25" fill="none" stroke="#658fd1" stroke-width="10"/>
+<path d="M307 88l30-18m41 27v33m-73 7 31 19" stroke="#5f95db" stroke-width="4" stroke-linecap="round"/>
+<circle cx="286" cy="83" r="18" fill="url(#ball)"/><circle cx="340" cy="52" r="19" fill="url(#ball)"/><circle cx="394" cy="83" r="21" fill="url(#ball)"/><circle cx="394" cy="144" r="18" fill="url(#ball)"/><circle cx="340" cy="175" r="16" fill="url(#ball)"/><circle cx="286" cy="144" r="17" fill="url(#ball)"/><circle cx="436" cy="56" r="13" fill="#ffad69"/><circle cx="433" cy="164" r="12" fill="#fff"/><circle cx="254" cy="58" r="11" fill="#fff"/></svg>
